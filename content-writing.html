@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Writing | Keshav Tech</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Bootstrap 5 CSS for proper navbar functionality -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #e53935;
+            --primary-dark: #b71c1c;
+            --primary-light: #ffcdd2;
+            --secondary: #263238;
+            --accent: #ff5252;
+            --bg: #ffffff;
+            --text: #333333;
+            --text-light: #666666;
+            --light-gray: #f5f5f5;
+            --medium-gray: #e0e0e0;
+            --dark-gray: #343a40;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 14px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navbar Custom Styles */
+        .navbar {
+            background-color: #fff !important;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            padding: 0.7rem 0;
+        }
+
+        .navbar.scrolled {
+            padding: 0.4rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary) !important;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand img {
+            height: 48px;
+            width: auto;
+            max-width: 180px;
+            max-height: 48px;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--dark-gray) !important;
+            font-weight: 500;
+            margin: 0 8px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover,
+        .navbar-nav .nav-link.active {
+            color: var(--primary) !important;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover::after,
+        .navbar-nav .nav-link.active::after {
+            width: 100%;
+        }
+
+        .navbar-toggler {
+            border: none;
+            padding: 0.5rem;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+
+        .dropdown-menu {
+            min-width: 260px;
+            border-radius: 1rem;
+            border: none;
+            box-shadow: var(--shadow-md);
+        }
+
+        .dropdown-item {
+            transition: background 0.2s;
+        }
+
+        .dropdown-item:hover {
+            background-color: var(--primary-light);
+            color: var(--primary-dark) !important;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            border: none;
+            padding: 12px 30px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            transition: var(--transition);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+        }
+
+        /* Responsive Navbar */
+        @media (max-width: 991.98px) {
+            .navbar-nav {
+                background: #fff;
+                border-radius: 0 0 1rem 1rem;
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+                margin-top: 0.5rem;
+                padding: 1rem 0;
+            }
+
+            .navbar-nav .nav-link {
+                margin: 0.5rem 0;
+            }
+
+            .btn-primary.ms-lg-3 {
+                margin-left: 0 !important;
+                margin-top: 1rem !important;
+                width: 100%;
+            }
+        }
+
+        /* Hide dropdown arrow on mobile for better look */
+        @media (max-width: 991.98px) {
+            .navbar-nav .dropdown-toggle::after {
+                display: none;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjAzKSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+            opacity: 0.6;
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero h2 {
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.85;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: var(--primary);
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            background-color: var(--primary-light);
+            color: var(--primary-dark);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: var(--primary-dark);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-light);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .service-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+
+        .service-list {
+            list-style-type: none;
+        }
+
+        .service-list li {
+            margin-bottom: 0.6rem;
+            position: relative;
+            padding-left: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .service-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+
+        /* Technologies Section */
+        .tech-section {
+            margin-bottom: 4rem;
+        }
+
+        .tech-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .tech-card {
+            background-color: white;
+            border-radius: var(--radius-sm);
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .tech-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-light);
+        }
+
+        .tech-icon {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            margin-bottom: 1rem;
+        }
+
+        .tech-name {
+            font-weight: 600;
+            color: var(--secondary);
+            text-align: center;
+        }
+
+        /* Process Section */
+        .process-section {
+            background-color: var(--light-gray);
+            padding: 4rem 0;
+            margin-bottom: 4rem;
+            border-radius: var(--radius-lg);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            counter-reset: step-counter;
+        }
+
+        .process-step {
+            background-color: white;
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            border-left: 4px solid var(--primary);
+        }
+
+        .process-step::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .step-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-dark);
+        }
+
+        .step-desc {
+            color: var(--text-light);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-info {
+            background-color: var(--light-gray);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+        }
+
+        .contact-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+        }
+
+        .contact-text {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .contact-details {
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-form-container {
+            background-color: white;
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--medium-gray);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.2);
+        }
+
+        textarea.form-input {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            padding: 0.8rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .submit-btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--dark-gray);
+            color: white;
+            padding: 80px 0 30px;
+            position: relative;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+            text-decoration: none;
+            display: inline-block;
+            word-break: break-word;
+        }
+
+        .footer-logo span {
+            color: var(--primary);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            word-break: break-word;
+        }
+
+        .footer-social {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .footer-social li {
+            margin-right: 0;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-links h4 {
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            color: white;
+            word-break: break-word;
+        }
+
+        .footer-links h4::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .footer-newsletter p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            word-break: break-word;
+        }
+
+        .newsletter-form {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-form input {
+            width: 100%;
+            height: 50px;
+            border-radius: 25px;
+            border: none;
+            padding: 0 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .newsletter-form input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .newsletter-form button {
+            position: absolute;
+            right: 5px;
+            top: 5px;
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            margin-top: 50px;
+        }
+
+        .copyright {
+            color: rgba(255, 255, 255, 0.5);
+            text-align: center;
+            word-break: break-word;
+        }
+
+        .copyright a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+
+            .contact-section {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 4rem 0;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero h2 {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                padding: 3rem 0;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .service-card {
+                padding: 1.5rem;
+            }
+
+            .process-step {
+                padding: 1.5rem;
+            }
+
+            .contact-info,
+            .contact-form-container {
+                padding: 1.5rem;
+            }
+        }
+
+        /* Footer Responsive */
+        .footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .footer-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px 0;
+            justify-content: space-between;
+        }
+
+        .footer-col {
+            flex: 1 1 180px;
+            min-width: 180px;
+            margin-bottom: 30px;
+        }
+
+        .footer-col-logo {
+            flex: 1 1 260px;
+            min-width: 220px;
+            margin-bottom: 30px;
+        }
+
+        .footer-col-newsletter {
+            flex: 1 1 260px;
+            min-width: 220px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 991px) {
+            .footer-row {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .footer-col,
+            .footer-col-logo,
+            .footer-col-newsletter {
+                min-width: 0;
+                width: 100%;
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .footer .container {
+                padding: 0 10px;
+            }
+
+            .footer-row {
+                flex-direction: column;
+            }
+
+            .footer-col,
+            .footer-col-logo,
+            .footer-col-newsletter {
+                width: 100%;
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid px-0">
+        <nav id="navbar" class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container-fluid px-lg-4 px-2">
+                <a class="navbar-brand" href="#home">
+                    <img src="assets/Keshav-Tech.png" class="img-fluid" alt="Keshav Tech Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navmenu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  d-flex align-items-center gap-2" href="#services" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span>Services</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="/brand-dev.html">
+                                        <i class="fas fa-lightbulb text-primary"></i>
+                                        <span>Brand Development</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="./creative-design.html">
+                                        <i class="fas fa-paint-brush text-danger"></i>
+                                        <span>Creative Graphics Designing</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="/video-motion.html">
+                                        <i class="fas fa-film text-warning"></i>
+                                        <span>Video & Motion Graphics</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="./content-writing.html">
+                                        <i class="fas fa-book text-dark"></i>
+                                        <span>Contact Wrinting</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="./digital-marketing.html">
+                                        <i class="fas fa-bullhorn text-success"></i>
+                                        <span>Digital Marketing & Social Media</span>
+                                    </a>
+                                </li>
+                                <li>
+                                        <a class="dropdown-item d-flex align-items-center gap-2 py-3" href="./web-application.html">
+                                        <i class="fas fa-mobile-alt text-info"></i>
+                                        <span>Web & Mobile Applications</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="/index.html#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/index.html#technologies">Technologies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/index.html#team">Team</a></li>
+                    </ul>
+                    <a href="/index.html#contact" class="btn btn-primary ms-lg-3 rounded-pill mt-2 mt-lg-0">
+                        <i class="fas fa-paper-plane me-2"></i>Contact Us
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero mt-5">
+            <div class="hero-content">
+                <h1>Professional Content Writing Services</h1>
+                <h2>Engage, Inform, and Convert with Powerful Words</h2>
+                <p>Our expert writers deliver high-quality, SEO-optimized content tailored to your brand's voice and
+                    business goals. From blogs to technical documentation, we help you connect with your audience and
+                    grow your business.</p>
+                <a href="#contact" class="cta-button">Get Started Today</a>
+            </div>
+        </section>
+        <main class="main-content container">
+            <!-- Content Writing Services -->
+            <section>
+                <h2 class="section-title">Our Content Writing Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-globe"></i></div>
+                        <h3 class="service-title">SEO Content</h3>
+                        <ul class="service-list">
+                            <li>Keyword-rich articles</li>
+                            <li>Optimized for search engines</li>
+                            <li>Improves organic traffic</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-blog"></i></div>
+                        <h3 class="service-title">Blog Writing</h3>
+                        <ul class="service-list">
+                            <li>Engaging storytelling</li>
+                            <li>Brand voice alignment</li>
+                            <li>Regular publishing strategy</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="service-title">Technical Content</h3>
+                        <ul class="service-list">
+                            <li>Software documentation</li>
+                            <li>Technical blogs and manuals</li>
+                            <li>Developer & user guides</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-globe-americas"></i></div>
+                        <h3 class="service-title">Website Content</h3>
+                        <ul class="service-list">
+                            <li>Landing page content</li>
+                            <li>Service & product pages</li>
+                            <li>Call-to-action focused writing</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                        <h3 class="service-title">Copywriting</h3>
+                        <ul class="service-list">
+                            <li>Persuasive ad copy</li>
+                            <li>Email campaigns & newsletters</li>
+                            <li>Sales pages & product descriptions</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                        <h3 class="service-title">Editing & Proofreading</h3>
+                        <ul class="service-list">
+                            <li>Grammar and style checks</li>
+                            <li>Content polishing</li>
+                            <li>Ensuring clarity and consistency</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Industries Served -->
+            <section>
+                <h2 class="section-title">Industries We Serve</h2>
+                <div class="services-grid">
+
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-user-md"></i></div>
+                        <h3 class="service-title">Healthcare</h3>
+                        <p>Compliance-focused content for clinics, hospitals, and wellness brands.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-building"></i></div>
+                        <h3 class="service-title">Real Estate</h3>
+                        <p>Attractive listings, location guides, and blogs for realtors & developers.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="service-title">Education</h3>
+                        <p>Engaging and informative content for schools, edtech, and trainers.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Process -->
+            <section class="process-section">
+                <div class="container">
+                    <h2 class="section-title">Our Content Workflow</h2>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <h3 class="step-title">Briefing</h3>
+                            <p class="step-desc">We understand your goals, tone, and target audience.</p>
+                        </div>
+                        <div class="process-step">
+                            <h3 class="step-title">Research</h3>
+                            <p class="step-desc">In-depth market, keyword, and competitor research.</p>
+                        </div>
+                        <div class="process-step">
+                            <h3 class="step-title">Writing</h3>
+                            <p class="step-desc">Our writers create compelling, original content.</p>
+                        </div>
+                        <div class="process-step">
+                            <h3 class="step-title">Review & Delivery</h3>
+                            <p class="step-desc">We revise, proofread, and deliver it on time.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us -->
+            <section>
+                <h2 class="section-title">Why Choose Our Writers</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-star"></i></div>
+                        <h3 class="service-title">Expert Writers</h3>
+                        <p>Skilled professionals in tech, health, business & more.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-clock"></i></div>
+                        <h3 class="service-title">On-Time Delivery</h3>
+                        <p>We respect your deadlines and deliver reliably.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-pen"></i></div>
+                        <h3 class="service-title">SEO Optimization</h3>
+                        <p>Content tailored for search engines and real readers.</p>
+                    </div>
+
+                </div>
+            </section>
+
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-row">
+                    <div class="footer-col footer-col-logo">
+                        <a href="#" class="footer-logo">Keshav <span>Tech</span></a>
+                        <div class="footer-about">
+                            <p>Delivering innovative IT solutions to help businesses thrive in the digital age. Our team
+                                of experts is dedicated to your success.</p>
+                            <ul class="footer-social">
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <div class="footer-links">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#services">Services</a></li>
+                                <li><a href="#about">About Us</a></li>
+                                <li><a href="#technologies">Technologies</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <div class="footer-links">
+                            <h4>Services</h4>
+                            <ul>
+                                <li><a href="#">Web Development</a></li>
+                                <li><a href="#">App Development</a></li>
+                                <li><a href="#">Cloud Solutions</a></li>
+                                <li><a href="#">UI/UX Design</a></li>
+                                <li><a href="#">Digital Marketing</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-col footer-col-newsletter">
+                        <div class="footer-newsletter">
+                            <h4>Newsletter</h4>
+                            <p>Subscribe to our newsletter for the latest updates and insights.</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="Your Email" required>
+                                <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        &copy; 2025 <a href="#">Keshav-Tech</a>. All Rights Reserved. | <a href="#">Privacy Policy</a> |
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap 5 JS (for navbar collapse and dropdown) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 30) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Newsletter form submission
+        document.querySelector('.newsletter-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Thank you for subscribing to our newsletter!');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
